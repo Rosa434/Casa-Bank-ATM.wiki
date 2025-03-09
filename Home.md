@@ -1,7 +1,7 @@
 
 ***
     Welcome to the Casa Bank ATM!
-
+![Imagem da Primeira Página de Saudação do Sistema de abertura do ATM Casa Bank ](image_1741542600179.png1,0MP.1344×768)
  Sua vida financeira na palma da sua mão.e caso você já nos conheça,
  Bem vindo(a) de volta!
  Acesse sua conta com segurança 
@@ -26,7 +26,10 @@ com a gente!
 •Transacoes seguras e protegidas com
 a tecnologia ATM Casa Bank.
 •Em caso de dúvidas,fale com nosso 
-suporte 24 horas 
+suporte 24 horas :
+Whatsapp.:+55(21)97362-2514
+E-mails: contatocasabank@gmail.com.br
+gomesgaldinocustodioshirlen@gmail.com![ Imagem da Página Inicial de Saudação e Abertura do Sistema ATM Casa Bank ](freepik_my_creation_20250309_144848.png1,0MP.1344×768)
 •ATM Casa Bank: a confiança que você 
 procura em um banco digital 
 
@@ -41,7 +44,7 @@ bancárias
 para uma vida financeira mais 
 tranquila.
 
-
+![Imagem de finalização de criação do conteúdo de saudações e boas vindas da primeira página do ATM Casa Bank ](freepik_my_creation_20250309_144824.png1,0MP.1344×768)
 
 
 
